@@ -1,3 +1,5 @@
+/* En css si quiero acceder un id tengo que primero poner un # y luego el nombre del id */
+/* Si quiero llamar a clases de html es con . y luego el nombre de la clase*/
 body{
     background-color: darkred;
 }
