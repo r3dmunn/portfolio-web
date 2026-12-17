@@ -1,9 +1,47 @@
 /* En css si quiero acceder un id tengo que primero poner un # y luego el nombre del id */
 /* Si quiero llamar a clases de html es con . y luego el nombre de la clase*/
 body{
-    background-color: darkred;
+    background-color: white;
+    font-family: "Helvetica Neue Light",sans-serif;
 }
 h1{
     text-align: center;
     font-size: 36px;
+}
+h3{
+    font-size: 16px;
+    font-family: "Helvetica Neue Thin",sans-serif;
+}
+.navbar{
+    font-family: "Helvetica Neue Light", sans-serif;
+    font-style: italic;
+    text-align: center;
+    font-size: 35px;
+    background-color: darkblue;
+    color: antiquewhite;
+}
+
+#intro{
+    display: block;
+}
+
+#intro-texto {
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+
+}
+
+#intro-imagen{
+    display:inline-block;
+    height: 200px;
+    width: 200px;
+}
+
+#intro-imagen img{
+    display: block;
+    height: 200px;
+    width: 200px;
+    background-size: cover;
 }
