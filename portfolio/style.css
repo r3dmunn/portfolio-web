@@ -17,17 +17,45 @@ h3{
     font-family: "Helvetica Neue Light", sans-serif;
     font-style: italic;
     text-align: center;
+    align-items: center;
     font-size: 35px;
     background-color: darkblue;
     color: antiquewhite;
+    box-shadow: 0 3px 3px rgba(0, 0, 0, .1);
+    left: 0;
+    position: relative;
+    top: 0;
+    width: 100%;
+    z-index: 2;
 }
 
-.navbar img{
-    display:inline-block;
-    background-size: cover;
-    width: 35px;
-    height: 35px;
+.container{
+    margin-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#header-text{
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    text-align: center;
     
+}
+
+a.logo{
+    background-image: url(images/srf-bioengineering-logo-preview.png);
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    text-indent: -9999em;
+    background-size: cover;
+    display: block;
+    height: 70px;
+    width: 70px;
 }
 
 #intro{
