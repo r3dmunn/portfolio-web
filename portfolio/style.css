@@ -59,14 +59,21 @@ a.logo{
 }
 
 #intro{
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: 250px;
+    width: fit-content;
+    margin: 0 auto;
 }
 
 #intro-texto {
     display: inline-block;
+    padding-top: 10%;
     width: 200px;
     height: 200px;
     text-align: center;
+    background-color: royalblue;
+    border-radius: 10px;
 
 }
 
@@ -84,7 +91,14 @@ a.logo{
 }
 
 #que-hago{
+    display: flex;
+    margin: 0 auto;
+    padding-top: 50px;
+    width: 300px;
+    height:fit-content;
+    background-color: royalblue;
     text-align: center;
+    border-radius: 10px;
 }
 
 .btn{
