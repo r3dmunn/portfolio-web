@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">SRF Bioengineering</title>
+<desc id="desc">A black gear surrounding an SRF monogram and a red electrocardiogram pulse.</desc>
+<rect width="512" height="512" fill="#fff"/>
+<path d="M 206.82,72.47 L 216.76,33.43 L 295.24,33.43 L 305.18,72.47 L 305.18,72.47 L 333.30,43.63 L 401.27,82.87 L 390.35,121.65 L 390.35,121.65 L 429.13,110.73 L 468.37,178.70 L 439.53,206.82 L 439.53,206.82 L 478.57,216.76 L 478.57,295.24 L 439.53,305.18 L 439.53,305.18 L 468.37,333.30 L 429.13,401.27 L 390.35,390.35 L 390.35,390.35 L 401.27,429.13 L 333.30,468.37 L 305.18,439.53 L 305.18,439.53 L 295.24,478.57 L 216.76,478.57 L 206.82,439.53 L 206.82,439.53 L 178.70,468.37 L 110.73,429.13 L 121.65,390.35 L 121.65,390.35 L 82.87,401.27 L 43.63,333.30 L 72.47,305.18 L 72.47,305.18 L 33.43,295.24 L 33.43,216.76 L 72.47,206.82 L 72.47,206.82 L 43.63,178.70 L 82.87,110.73 L 121.65,121.65 L 121.65,121.65 L 110.73,82.87 L 178.70,43.63 L 206.82,72.47 Z" fill="#090909"/>
+<circle cx="256" cy="256" r="176" fill="#fff"/>
+<text x="256" y="263" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-9" fill="#090909">SRF</text>
+<path d="M 105 331 H 181 L 199 331 L 217 312 L 235 350 L 254 286 L 273 371 L 292 331 H 407" fill="none" stroke="#e50918" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
