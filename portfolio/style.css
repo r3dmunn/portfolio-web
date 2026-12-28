@@ -72,7 +72,7 @@ a.logo{
     width: 200px;
     height: 200px;
     text-align: center;
-    background-color: royalblue;
+    background-color: #f0f0f0;
     border-radius: 10px;
 
 }
@@ -96,36 +96,14 @@ a.logo{
     padding-top: 50px;
     width: 300px;
     height:fit-content;
-    background-color: royalblue;
+    background-color: #f0f0f0;
     text-align: center;
     border-radius: 10px;
 }
 
-.btn{
-    display: block;
-    width: fit-content;
-    margin: 0 auto;
-    padding: 10px 20px;
-    background-color: #007bff;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-
-.btn a{
-    text-decoration: none;
-    color: white;
-}
-
-.btn:hover{
-    background-color:#0056b3 ;
-}
-
-.btn:focus-visible{
-    outline: 3px solid #007bff;
-    outline-offset: 2px;
+#calc-signos-vitales img{
+    width: 350px;
+    height: 250px;
 }
 
 .caja-lenguajes{
