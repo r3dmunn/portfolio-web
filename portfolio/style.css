@@ -93,17 +93,84 @@ a.logo{
 #que-hago{
     display: flex;
     margin: 0 auto;
-    padding-top: 50px;
-    width: 300px;
+    
+    width: 500px;
     height:fit-content;
     background-color: #f0f0f0;
     text-align: center;
     border-radius: 10px;
 }
 
+#que-hago p{
+    text-align: center;
+}
+
+#ECG{
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 8px;
+    background: #f0f0f0;
+}
+
+
+#ECG article{
+    display: inline-block;
+    width: 275px;
+    height: 275px;
+}
+
+
+#ECG img{
+    display: inline-block;
+    width: 250px;
+    height: 200px;
+}
+
+#frecuencia-cardiaca{
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 8px;
+    background: #f0f0f0;    
+}
+
+#frecuencia-cardiaca article{
+    display: inline-block;
+    width: 275px;
+    height: 275px;
+}
+
+#frecuencia-cardiaca img{
+    display: inline-block;
+    width: 250px;
+    height: 200px;   
+}
+
+#calc-signos-vitales{
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 8px;
+    background: #f0f0f0;
+
+}
+
+#calc-signos-vitales article{
+    display:inline-block;
+    width: 275px;
+    height: 275px;
+    
+}
+
 #calc-signos-vitales img{
-    width: 350px;
-    height: 250px;
+    display: inline-block;
+    
+    width: 275px;
+    height: 175px;
 }
 
 .caja-lenguajes{
